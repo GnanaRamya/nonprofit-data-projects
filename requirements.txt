@@ -1,0 +1,11 @@
+snowflake-connector-python==3.7.0
+snowflake-sqlalchemy==1.5.3
+streamlit==1.35.0
+dbt-snowflake==1.8.0
+pandas==2.2.2
+plotly==5.22.0
+python-dotenv==1.0.1
+requests==2.32.2
+google-api-python-client==2.134.0
+azure-storage-blob==12.21.0
+pyarrow==16.1.0
